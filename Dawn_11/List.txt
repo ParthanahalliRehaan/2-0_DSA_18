@@ -1,0 +1,108 @@
+in-place?, No extra space SC is O(1).
+Learnt:
+Two pointers works just for Sorted.
+Sometimes we will either need to sort or be よくばり.
+SLIDING Window - SubVector or SubString
+
+NOW When to use these two pointers??? Like when beg end, when fast slow, when sliding under fast slow, when よくばり???
+
+I remember making some notes During DSAs College lectures, like I figured that each DS needs insertion/deletion at 0, end, i(its more complicated then it appears, like we can move forward and insert or move backwards and insert), searching, sorting …
+DATA STRUCTURES - STUDY FRAMEWORK
+
+1. OPERATIONS
+   - Access
+   - Traversal
+   - Searching
+   - Insertion
+     - Beginning (0)
+     - End
+     - Arbitrary index (i)
+     - Before/After an element
+   - Deletion
+     - Beginning (0)
+     - End
+     - Arbitrary index (i)
+     - By value
+   - Updating
+   - Sorting
+   - Merging
+   - Splitting
+   - Reversing
+   - Counting
+   - Checking (Empty/Full)
+
+2. PROPERTIES
+   - Memory layout (Contiguous/Non-contiguous)
+   - Memory allocation (Static/Dynamic)
+   - Capacity
+   - Ordering
+   - Duplicate handling
+   - Access method (Random/Sequential)
+   - Memory overhead
+   - Resizing
+
+3. DATA STRUCTURE CATEGORIES
+
+   A. CONTIGUOUS
+      - Array
+      - Dynamic Array
+      - String
+      - Matrix
+
+   B. LINKED
+      - Singly Linked List
+      - Doubly Linked List
+      - Circular Linked List
+      - Circular Doubly Linked List
+
+   C. ASSOCIATIVE
+      - Hash Table
+      - Hash Map
+      - Hash Set
+      - Tree Map
+      - Tree Set
+
+   D. HIERARCHICAL
+      - Binary Tree
+      - Binary Search Tree
+      - AVL Tree
+      - Red-Black Tree
+      - Heap
+      - Trie
+      - B-Tree
+
+   E. NETWORK
+      - Graph
+      - Directed Graph
+      - Undirected Graph
+      - Weighted Graph
+
+   F. SPECIALIZED
+      - Stack
+      - Queue
+      - Deque
+      - Priority Queue
+      - Disjoint Set (Union-Find)
+      - Segment Tree
+      - Fenwick Tree
+      - Sparse Table
+
+4. STUDY TEMPLATE
+   1. Introduction & Purpose
+   2. Internal Structure
+   3. Memory Representation
+   4. Properties
+   5. Operations & Variations
+   6. Time Complexity
+   7. Space Complexity
+   8. C++ Implementation From Scratch
+   9. Real-World Applications
+   10. Limitations
+   11. Comparison With Similar DS
+
+5. COMPLEXITY ANALYSIS
+   - Best Case
+   - Average Case
+   - Worst Case
+   - Time Complexity
+   - Space Complexity

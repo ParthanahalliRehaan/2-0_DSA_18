@@ -42,3 +42,6 @@ Two pointers has 3 variants -> <-, -> ->, <- <-. Even sliding window comes under
 **PROGRESS?:**
 *FORMAT*: MON/DATE - No.QNSs
 
+
+JAN/1 - 1 https://leetcode.com/problems/minimum-size-subarray-sum/description/
+
